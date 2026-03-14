@@ -1,0 +1,20 @@
+{
+  "stage_failure_analysis": {
+    "description": "Analyze pipeline failures by stage and organization",
+    "steps": [
+      "Identify stage with highest failure count",
+      "Identify organization responsible for most failures",
+      "Check number of stalled pipelines",
+      "Determine possible root cause"
+    ]
+  },
+  "pipeline_health_report": {
+    "description": "Generate operational pipeline report",
+    "steps": [
+      "Calculate failure rate",
+      "Calculate stalled pipelines",
+      "Determine system health",
+      "Generate summary report"
+    ]
+  }
+}

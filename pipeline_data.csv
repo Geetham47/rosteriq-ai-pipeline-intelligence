@@ -1,0 +1,21 @@
+timestamp,id,client,org,market,place,occupation,records_processed,records_failed,records_success,stage,status,latency_ms,retries,worker,node,region,pipeline_version,is_stuck,fail_rec_cnt,error
+2026-03-13 10:01,1001,HealthNet,OrgA,California,California,Data Engineer,5000,10,4990,INGEST,success,120,0,w1,n1,us-west,1.2,0,0,
+2026-03-13 10:03,1002,HealthNet,OrgB,Texas,Texas,Developer,4800,50,4750,MAP,failed,200,1,w2,n2,us-east,1.2,0,50,Mapping schema mismatch
+2026-03-13 10:05,1003,MedCare,OrgC,Florida,Florida,Analyst,4200,0,4200,VALIDATE,success,95,0,w1,n1,us-east,1.2,0,0,
+2026-03-13 10:07,1004,MedCare,OrgD,California,California,Manager,5100,300,4800,TRANSFORM,failed,320,2,w3,n3,us-west,1.2,0,300,Validation failure in patient id
+2026-03-13 10:09,1005,WellnessCo,OrgE,New York,New York,Data Engineer,5300,0,5300,LOAD,success,150,0,w1,n2,us-east,1.2,0,0,
+2026-03-13 10:11,1006,HealthNet,OrgB,Texas,Texas,Developer,4600,120,4480,MAP,failed,210,1,w2,n2,us-east,1.2,0,120,Mapping configuration error
+2026-03-13 10:13,1007,MedCare,OrgC,Florida,Florida,Analyst,4400,0,4400,INGEST,success,110,0,w2,n3,us-east,1.2,0,0,
+2026-03-13 10:15,1008,WellnessCo,OrgF,Washington,Washington,Architect,5200,200,5000,VALIDATE,failed,260,1,w4,n4,us-west,1.2,0,200,Authentication failure
+2026-03-13 10:17,1009,HealthNet,OrgA,California,California,Data Scientist,5100,0,5100,LOAD,success,130,0,w1,n1,us-west,1.2,0,0,
+2026-03-13 10:19,1010,MedCare,OrgD,California,California,Manager,4900,0,4900,TRANSFORM,success,150,0,w2,n2,us-west,1.2,0,0,
+2026-03-13 10:21,1011,WellnessCo,OrgE,New York,New York,Analyst,4700,300,4400,VALIDATE,failed,280,2,w3,n3,us-east,1.2,0,300,Validation rule violation
+2026-03-13 10:23,1012,HealthNet,OrgB,Texas,Texas,Developer,4500,100,4400,MAP,failed,220,1,w2,n2,us-east,1.2,0,100,Mapping schema mismatch
+2026-03-13 10:25,1013,MedCare,OrgC,Florida,Florida,Analyst,4300,0,4300,LOAD,success,100,0,w1,n3,us-east,1.2,0,0,
+2026-03-13 10:27,1014,WellnessCo,OrgF,Washington,Washington,Architect,5100,0,5100,INGEST,success,115,2,w2,n4,us-west,1.2,0,0,
+2026-03-13 10:29,1015,HealthNet,OrgA,California,California,Data Engineer,5200,0,5200,VALIDATE,success,120,0,w1,n1,us-west,1.2,0,0,
+2026-03-13 10:31,1016,MedCare,OrgD,California,California,Manager,4800,200,4600,TRANSFORM,failed,310,2,w3,n2,us-west,1.2,0,200,Timeout contacting downstream API
+2026-03-13 10:33,1017,WellnessCo,OrgE,New York,New York,Data Scientist,4700,0,4700,LOAD,success,140,3,w1,n3,us-east,1.2,0,0,
+2026-03-13 10:35,1018,HealthNet,OrgB,Texas,Texas,Developer,4500,150,4350,MAP,failed,240,1,w2,n2,us-east,1.2,0,150,Mapping schema mismatch
+2026-03-13 10:37,1019,MedCare,OrgC,Florida,Florida,Analyst,4400,0,4400,INGEST,success,105,0,w1,n3,us-east,1.2,0,0,
+2026-03-13 10:39,1020,WellnessCo,OrgF,Washington,Washington,Architect,5000,250,4750,VALIDATE,failed,290,2,w4,n4,us-west,1.2,0,250,Authentication token expired

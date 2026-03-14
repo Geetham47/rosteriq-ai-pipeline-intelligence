@@ -1,0 +1,30 @@
+{
+  "pipeline_stages": {
+    "INGEST": "Initial ingestion of provider roster files into the processing system.",
+    "PRE_PROCESS": "Data normalization and preparation before transformation.",
+    "MAP": "Transforms incoming provider data into the standardized schema.",
+    "VALIDATION": "Applies compliance and schema rules to ensure data correctness.",
+    "DART_GENERATION": "Creates DART formatted files for downstream systems.",
+    "SPS_LOAD": "Loads processed provider data into the SPS system."
+  },
+
+  "metrics": {
+    "FAIL_REC_CNT": "Records that failed processing due to system or transformation errors.",
+    "REJ_REC_CNT": "Records rejected because they violate validation or compliance rules.",
+    "SKIP_REC_CNT": "Records skipped because they were duplicates or already processed.",
+    "TOT_REC_CNT": "Total number of records received in the file.",
+    "SCS_REC_CNT": "Records successfully processed."
+  },
+
+  "health_flags": {
+    "GREEN": "Pipeline operating normally.",
+    "YELLOW": "Potential issues detected that may require monitoring.",
+    "RED": "Pipeline failure requiring operational attention."
+  },
+
+  "lob_types": {
+    "HMO": "Health Maintenance Organization healthcare plan.",
+    "PPO": "Preferred Provider Organization healthcare plan.",
+    "FFS": "Fee-for-service Medicare or Medicaid payment model."
+  }
+}
